@@ -236,6 +236,23 @@ for i,m in enumerate(json.load(open('muse_add.json',encoding='utf-8'))):
     if '日本郵便' not in m['carriers']: m.pop('jp',None)
     if set(m['links'])=={'新潟直送計画'} and m['carriers']==['ヤマト']: m['cnote']=''
     add(m)
+# 2026/12 追加分（楽天・Yahoo!の洗い直し、自社サイト探し）: add2.json
+import unicodedata as _ud
+_A2=json.load(open('add2.json',encoding='utf-8'))
+for d in _A2['add']:
+    nm=lambda x:_ud.normalize('NFKC',x).strip()
+    r=add(mk(d['id'],nm(d['shop']),nm(d['company']),nm(d['addr']),d.get('tel',''),d['carriers'],['','',''],d['cool'],d['ch'],d['url']))
+    r['genre']=d['genre']
+    for k,u in (d.get('links2') or {}).items(): r['links'][k]=u
+for m in _A2['merge']:
+    t=byid.get(m['to'])
+    if not t: print('MISSING merge2',m['to']); continue
+    t['links'].setdefault(m['ch'],m['url'])
+    for c in m.get('car',[]):
+        if c not in t['carriers']: t['carriers'].append(c)
+    if m.get('cool'): t['cool']=True
+for k,v in _A2.get('fix',{}).items():
+    if k in byid: byid[k].update(v)
 # fix: atechigo address (女池上山 is 中央区)
 for r in rows:
     if r['id']=='u-3': r['company']='峰乃白梅酒造株式会社'

@@ -1,0 +1,1035 @@
+{
+"add": [
+{
+"id": "r2-lacus",
+"shop": "LacuS 楽天市場店",
+"company": "株式会社ＬａｃｕＳ",
+"addr": "中央区紫竹山６－３－５",
+"tel": "0253339119",
+"carriers": [
+"ヤマト"
+],
+"cool": true,
+"ch": "楽天",
+"url": "https://www.rakuten.co.jp/lacus/",
+"genre": "衣料・服飾"
+},
+{
+"id": "r2-finebookpremiere",
+"shop": "ファインブックプレミア",
+"company": "ファインブック",
+"addr": "中央区本町通１１番町１８３４",
+"tel": "025-224-2015",
+"carriers": [
+"ヤマト",
+"佐川",
+"日本郵便"
+],
+"cool": false,
+"ch": "楽天",
+"url": "https://www.rakuten.co.jp/finebookpremiere/",
+"genre": "本・趣味・文具"
+},
+{
+"id": "r2-re-st",
+"shop": "服飾雑貨　リスト",
+"company": "Ｒｅ-ｓｔ ～リスト～",
+"addr": "中央区神道寺１－７－２神道寺ハイツ２号棟６１３号",
+"tel": "025-242-3122",
+"carriers": [
+"ヤマト"
+],
+"cool": false,
+"ch": "楽天",
+"url": "https://www.rakuten.co.jp/re-st/",
+"genre": "衣料・服飾"
+},
+{
+"id": "r2-cosme-premium",
+"shop": "コスメプレミア 楽天市場店",
+"company": "美容と生活株式会社",
+"addr": "中央区下大川前通三ノ町２２３０ブリッジス２Ｆ",
+"tel": "025-378-0015",
+"carriers": [
+"ヤマト",
+"佐川",
+"日本郵便"
+],
+"cool": false,
+"ch": "楽天",
+"url": "https://www.rakuten.co.jp/cosme-premium/",
+"genre": "雑貨・その他"
+},
+{
+"id": "r2-up-avanti",
+"shop": "un passo AVANTI",
+"company": "カヴァーワーク株式会社",
+"addr": "中央区上近江 3丁目2-27",
+"tel": "025-282-1969",
+"carriers": [
+"佐川",
+"日本郵便"
+],
+"cool": false,
+"ch": "楽天",
+"url": "https://www.rakuten.co.jp/up-avanti/",
+"genre": "衣料・服飾"
+},
+{
+"id": "r2-hi-fine",
+"shop": "hi-fine",
+"company": "ＦＩＮＤ",
+"addr": "中央区古町通4番町634第3ロイヤル礎1F",
+"tel": "025-229-9788",
+"carriers": [
+"ヤマト"
+],
+"cool": false,
+"ch": "楽天",
+"url": "https://www.rakuten.co.jp/hi-fine/",
+"genre": "衣料・服飾"
+},
+{
+"id": "r2-motsunabemarukichi",
+"shop": "極旨もつ鍋専門店丸吉",
+"company": "Ｉグループ株式会社",
+"addr": "中央区弁天1-3-7 パルナス",
+"tel": "07015222106",
+"carriers": [
+"ヤマト",
+"佐川"
+],
+"cool": true,
+"ch": "楽天",
+"url": "https://www.rakuten.co.jp/motsunabemarukichi/",
+"genre": "食品・ギフト"
+},
+{
+"id": "r2-naturegems",
+"shop": "naturegems",
+"company": "株式会社サンポウ",
+"addr": "中央区 関屋浜松町101-2",
+"tel": "0253747333",
+"carriers": [
+"佐川",
+"日本郵便"
+],
+"cool": false,
+"ch": "楽天",
+"url": "https://www.rakuten.co.jp/naturegems/",
+"genre": "雑貨・その他"
+},
+{
+"id": "r2-ezee-curtain",
+"shop": "カーテンのEzee楽天市場店",
+"company": "ユニベール株式会社",
+"addr": "中央区船場町二丁目3436番地1",
+"tel": "08003000555",
+"carriers": [
+"ヤマト",
+"佐川",
+"西濃"
+],
+"cool": false,
+"ch": "楽天",
+"url": "https://www.rakuten.co.jp/ezee-curtain/",
+"genre": "キッチン・家具・生活"
+},
+{
+"id": "r2-tsukitotaiyo",
+"shop": "月と太陽",
+"company": "ワールドコスメ株式会社",
+"addr": "中央区下大川前通三ノ町２２３０ブリッジス２Ｆ",
+"tel": "0252256337",
+"carriers": [
+"ヤマト"
+],
+"cool": false,
+"ch": "楽天",
+"url": "https://www.rakuten.co.jp/tsukitotaiyo/",
+"genre": "雑貨・その他"
+},
+{
+"id": "r2-mushimushi-busters",
+"shop": "ムシムシバスターズ",
+"company": "株式会社ムシムシバスターズ",
+"addr": "北区太田甲５３８５",
+"tel": "0253872738",
+"carriers": [
+"ヤマト"
+],
+"cool": false,
+"ch": "楽天",
+"url": "https://www.rakuten.co.jp/mushimushi-busters/",
+"genre": "キッチン・家具・生活"
+},
+{
+"id": "r2-dreammax",
+"shop": "ドリームMAX　楽天市場店",
+"company": "ドリームコーポレーション株式会社",
+"addr": "東区臨港１－１０－４",
+"tel": "025-250-6219",
+"carriers": [
+"ヤマト",
+"佐川",
+"日本郵便",
+"西濃"
+],
+"cool": false,
+"ch": "楽天",
+"url": "https://www.rakuten.co.jp/dreammax/",
+"genre": "キッチン・家具・生活"
+},
+{
+"id": "r2-bouro",
+"shop": "bouro楽天市場店",
+"company": "株式会社スリータップ",
+"addr": "東区末広町３－１４",
+"tel": "07092027685",
+"carriers": [],
+"cool": false,
+"ch": "楽天",
+"url": "https://www.rakuten.co.jp/bouro/",
+"genre": "衣料・服飾"
+},
+{
+"id": "r2-tabistyle",
+"shop": "旅STYLE",
+"company": "株式会社ゆめ企画ネット",
+"addr": "江南区亀田大月3-5-38",
+"tel": "025-279-5070",
+"carriers": [
+"ヤマト",
+"佐川",
+"日本郵便"
+],
+"cool": false,
+"ch": "楽天",
+"url": "https://www.rakuten.co.jp/tabistyle/",
+"genre": "雑貨・その他"
+},
+{
+"id": "r2-ryus-select",
+"shop": "腕時計＆ブランドギフト　SEIKA",
+"company": "株式会社精華",
+"addr": "江南区曙町5丁目3-41 1階",
+"tel": "025-250-7843",
+"carriers": [
+"ヤマト",
+"佐川",
+"日本郵便"
+],
+"cool": false,
+"ch": "楽天",
+"url": "https://www.rakuten.co.jp/ryus-select/",
+"genre": "衣料・服飾"
+},
+{
+"id": "r2-taiwan-kawaii",
+"shop": "台湾 kawaii shop",
+"company": "Ｓｔａｒｓ合同会社",
+"addr": "秋葉区草水町３－３－２８",
+"tel": "0250273515",
+"carriers": [
+"日本郵便"
+],
+"cool": false,
+"ch": "楽天",
+"url": "https://www.rakuten.co.jp/taiwan-kawaii/",
+"genre": "雑貨・その他"
+},
+{
+"id": "r2-syokouen",
+"shop": "片岡笑幸園「悠々の森」",
+"company": "片岡笑幸園",
+"addr": "秋葉区出戸６４２",
+"tel": "0250-22-2070",
+"carriers": [
+"ヤマト"
+],
+"cool": false,
+"ch": "楽天",
+"url": "https://www.rakuten.co.jp/syokouen/",
+"genre": "農園・花・園芸"
+},
+{
+"id": "r2-sasapri",
+"shop": "ささゆう楽天市場店",
+"company": "笹勇印刷株式会社",
+"addr": "南区白根１３５８－１",
+"tel": "025-373-2191",
+"carriers": [
+"ヤマト",
+"日本郵便"
+],
+"cool": false,
+"ch": "楽天",
+"url": "https://www.rakuten.co.jp/sasapri/",
+"genre": "本・趣味・文具"
+},
+{
+"id": "r2-santnore",
+"shop": "サントノーレ",
+"company": "株式会社藤井繊維",
+"addr": "西区山田3315",
+"tel": "027-362-6966",
+"carriers": [
+"ヤマト",
+"日本郵便"
+],
+"cool": false,
+"ch": "楽天",
+"url": "https://www.rakuten.co.jp/santnore/",
+"genre": "衣料・服飾"
+},
+{
+"id": "r2-hankomaturi",
+"shop": "はんこ祭り",
+"company": "株式会社Ｓｌｏｗ ｈａｎｄ",
+"addr": "西区寺地５８０番地９",
+"tel": "0256-78-8914",
+"carriers": [
+"佐川",
+"日本郵便"
+],
+"cool": false,
+"ch": "楽天",
+"url": "https://www.rakuten.co.jp/hankomaturi/",
+"genre": "本・趣味・文具",
+"links2": {
+"Yahoo!": "https://store.shopping.yahoo.co.jp/hankomaturi/"
+}
+},
+{
+"id": "r2-cmyselect",
+"shop": "CompactMart",
+"company": "ヒューマライズ株式会社",
+"addr": "西蒲区和納１－１２－５",
+"tel": "05052354550",
+"carriers": [
+"ヤマト",
+"日本郵便"
+],
+"cool": false,
+"ch": "楽天",
+"url": "https://www.rakuten.co.jp/cmyselect/",
+"genre": "キッチン・家具・生活"
+},
+{
+"id": "r2-iwamatsu-salmon",
+"shop": "サーモン専門店岩松",
+"company": "有限会社岩松水産",
+"addr": "西区内野町533-14",
+"tel": "025-201-8305",
+"carriers": [
+"ヤマト"
+],
+"cool": true,
+"ch": "楽天",
+"url": "https://www.rakuten.co.jp/iwamatsu-salmon/",
+"genre": "水産"
+},
+{
+"id": "r2-ballistik",
+"shop": "ballistik バリスティック",
+"company": "ｂａｌｌｉｓｔｉｋ",
+"addr": "西区小針6-61-13 ウェルズ21小針6-C",
+"tel": "025-378-2747",
+"carriers": [
+"ヤマト"
+],
+"cool": false,
+"ch": "楽天",
+"url": "https://www.rakuten.co.jp/ballistik/",
+"genre": "工具・車・スポーツ"
+},
+{
+"id": "r2-yusyo",
+"shop": "遊翔楽天市場店",
+"company": "有限会社遊翔",
+"addr": "西区平島１－７－２",
+"tel": "0252304628",
+"carriers": [
+"日本郵便"
+],
+"cool": false,
+"ch": "楽天",
+"url": "https://www.rakuten.co.jp/yusyo/",
+"genre": "雑貨・その他"
+},
+{
+"id": "y2-meibokuya-shop",
+"shop": "めいぼくや webshop",
+"company": "株式会社めいぼくや",
+"addr": "中央区入船町一丁目3675-3",
+"tel": "025-201-7270",
+"carriers": [
+"ヤマト",
+"日本郵便"
+],
+"cool": false,
+"ch": "Yahoo!",
+"url": "https://store.shopping.yahoo.co.jp/meibokuya-shop/",
+"genre": "キッチン・家具・生活"
+},
+{
+"id": "y2-e-monokaeru",
+"shop": "いいもの買える.com Yahoo!店",
+"company": "オフィス渡辺",
+"addr": "中央区新和1-1-51プレリュードA202",
+"tel": "025-281-4379",
+"carriers": [
+"ヤマト",
+"佐川",
+"日本郵便",
+"西濃"
+],
+"cool": false,
+"ch": "Yahoo!",
+"url": "https://store.shopping.yahoo.co.jp/e-monokaeru/",
+"genre": "雑貨・その他"
+},
+{
+"id": "y2-proup-shop",
+"shop": "PROUPインパクトシリーズSHOP!",
+"company": "PROUP株式会社",
+"addr": "中央区西大畑町617番地2 2F",
+"tel": "025-290-7704",
+"carriers": [
+"ヤマト"
+],
+"cool": false,
+"ch": "Yahoo!",
+"url": "https://store.shopping.yahoo.co.jp/proup-shop/",
+"genre": "工具・車・スポーツ"
+},
+{
+"id": "y2-salutestore",
+"shop": "Salute Store",
+"company": "株式会社Salute",
+"addr": "西区小新南2丁目13番2号",
+"tel": "025-282-7228",
+"carriers": [
+"ヤマト",
+"佐川",
+"日本郵便"
+],
+"cool": false,
+"ch": "Yahoo!",
+"url": "https://store.shopping.yahoo.co.jp/salutestore/",
+"genre": "雑貨・その他"
+},
+{
+"id": "o3-store.tabunoki.net",
+"shop": "自家焙煎珈琲 たぶの木",
+"company": "個人",
+"addr": "西区中野小屋356",
+"tel": "",
+"carriers": [],
+"cool": false,
+"ch": "自社サイト",
+"url": "https://store.tabunoki.net/",
+"genre": "菓子・飲料"
+},
+{
+"id": "o3-koshino-kirameki.co.jp",
+"shop": "aelu WA（アエルワ）",
+"company": "KIRAMEKI株式会社",
+"addr": "江南区亀田工業団地2-1-25",
+"tel": "",
+"carriers": [
+"ヤマト"
+],
+"cool": false,
+"ch": "自社サイト",
+"url": "https://koshino-kirameki.co.jp/",
+"genre": "雑貨・その他"
+},
+{
+"id": "o3-www.3bs.jp",
+"shop": "日本スリービー・サイエンティフィック オンラインショップ",
+"company": "日本スリービー・サイエンティフィック株式会社",
+"addr": "江南区曽野木2-5-18",
+"tel": "",
+"carriers": [],
+"cool": false,
+"ch": "自社サイト",
+"url": "https://www.3bs.jp/",
+"genre": "雑貨・その他"
+},
+{
+"id": "o3-www.outasight.shop",
+"shop": "OUTASIGHT（エスニックアクセサリー・アジアン雑貨）",
+"company": "個人",
+"addr": "中央区本町通10番町1848",
+"tel": "",
+"carriers": [
+"ヤマト",
+"日本郵便"
+],
+"cool": false,
+"ch": "自社サイト",
+"url": "https://www.outasight.shop/",
+"genre": "衣料・服飾"
+},
+{
+"id": "o3-www.mate-n-raw.com",
+"shop": "Mate-N-Raw",
+"company": "個人",
+"addr": "中央区古町通5番町598-3",
+"tel": "",
+"carriers": [
+"ヤマト"
+],
+"cool": false,
+"ch": "自社サイト",
+"url": "https://www.mate-n-raw.com/",
+"genre": "衣料・服飾"
+},
+{
+"id": "o3-hasegawa-okome.jp",
+"shop": "長谷川米穀",
+"company": "株式会社長谷川米穀",
+"addr": "西蒲区河井2763-1",
+"tel": "",
+"carriers": [
+"ヤマト",
+"佐川"
+],
+"cool": false,
+"ch": "自社サイト",
+"url": "https://hasegawa-okome.jp/",
+"genre": "米・農産物"
+},
+{
+"id": "o3-nikumandarake.com",
+"shop": "肉まんだらけ",
+"company": "ZENMARU corporation",
+"addr": "中央区花園1-1-1",
+"tel": "",
+"carriers": [],
+"cool": false,
+"ch": "自社サイト",
+"url": "https://nikumandarake.com/",
+"genre": "食品・ギフト"
+},
+{
+"id": "o3-compass-niigata.com",
+"shop": "compass 新潟",
+"company": "有限会社シィーエムイー",
+"addr": "中央区古町通4番町568",
+"tel": "",
+"carriers": [
+"ヤマト",
+"佐川"
+],
+"cool": false,
+"ch": "自社サイト",
+"url": "https://compass-niigata.com/",
+"genre": "衣料・服飾"
+},
+{
+"id": "o3-sato-syokai.jp",
+"shop": "クリーンエコ",
+"company": "—",
+"addr": "中央区鳥屋野4-592-1",
+"tel": "",
+"carriers": [],
+"cool": false,
+"ch": "自社サイト",
+"url": "https://sato-syokai.jp/",
+"genre": "雑貨・その他"
+},
+{
+"id": "o3-www.chiisanamori.co.jp",
+"shop": "小さな森ショップ",
+"company": "有限会社泉花園",
+"addr": "中央区山二ツ296",
+"tel": "",
+"carriers": [
+"ヤマト"
+],
+"cool": false,
+"ch": "自社サイト",
+"url": "https://www.chiisanamori.co.jp/",
+"genre": "農園・花・園芸"
+},
+{
+"id": "o3-banshodo.biz",
+"shop": "萬松堂",
+"company": "株式会社萬松堂",
+"addr": "中央区古町通6番町958",
+"tel": "",
+"carriers": [
+"ヤマト"
+],
+"cool": false,
+"ch": "自社サイト",
+"url": "https://banshodo.biz/",
+"genre": "本・趣味・文具"
+},
+{
+"id": "o3-www.tresyarn.com",
+"shop": "Tres Yarn（輸入毛糸）",
+"company": "個人",
+"addr": "中央区東湊町通1ノ町5922-1",
+"tel": "",
+"carriers": [
+"ヤマト",
+"日本郵便"
+],
+"cool": false,
+"ch": "自社サイト",
+"url": "https://www.tresyarn.com/",
+"genre": "雑貨・その他"
+},
+{
+"id": "o3-straight-niigata.com",
+"shop": "Straight Vintage Store",
+"company": "個人",
+"addr": "中央区南浜通1番町372-17",
+"tel": "",
+"carriers": [
+"ヤマト"
+],
+"cool": false,
+"ch": "自社サイト",
+"url": "https://straight-niigata.com/",
+"genre": "衣料・服飾"
+},
+{
+"id": "o3-avi.shopselect.net",
+"shop": "アヴィオンラインショップ",
+"company": "株式会社アヴィ",
+"addr": "中央区花園1-1-1",
+"tel": "",
+"carriers": [
+"ヤマト",
+"日本郵便"
+],
+"cool": false,
+"ch": "自社サイト",
+"url": "https://avi.shopselect.net/",
+"genre": "衣料・服飾"
+},
+{
+"id": "o3-m-lab-inc.com",
+"shop": "m-lab 公式オンラインショップ",
+"company": "m-lab株式会社",
+"addr": "西区流通センター2-4-2",
+"tel": "",
+"carriers": [],
+"cool": false,
+"ch": "自社サイト",
+"url": "https://m-lab-inc.com/",
+"genre": "雑貨・その他"
+},
+{
+"id": "o3-kagoshimasyouji.com",
+"shop": "籠島商事",
+"company": "籠島商事株式会社",
+"addr": "東区紫竹卸新町1808-21",
+"tel": "",
+"carriers": [
+"ヤマト"
+],
+"cool": false,
+"ch": "自社サイト",
+"url": "https://kagoshimasyouji.com/",
+"genre": "雑貨・その他"
+},
+{
+"id": "o3-www.sourin-shop.com",
+"shop": "ソーリン（美容・健康）",
+"company": "株式会社ソーリン",
+"addr": "東区中山8-3-11",
+"tel": "",
+"carriers": [
+"ヤマト",
+"日本郵便"
+],
+"cool": false,
+"ch": "自社サイト",
+"url": "https://www.sourin-shop.com/",
+"genre": "雑貨・その他"
+},
+{
+"id": "o3-www.takumicraft.com",
+"shop": "タクミクラフト（新潟の伝統工芸）",
+"company": "個人",
+"addr": "西区真砂1-16-18",
+"tel": "",
+"carriers": [
+"ヤマト"
+],
+"cool": false,
+"ch": "自社サイト",
+"url": "https://www.takumicraft.com/",
+"genre": "キッチン・家具・生活"
+},
+{
+"id": "o3-daiyu88.com",
+"shop": "からし屋 大祐",
+"company": "有限会社大祐",
+"addr": "秋葉区新町3-13-25",
+"tel": "",
+"carriers": [
+"ヤマト",
+"日本郵便"
+],
+"cool": false,
+"ch": "自社サイト",
+"url": "https://daiyu88.com/",
+"genre": "食品・ギフト"
+},
+{
+"id": "o3-www.shop025.com",
+"shop": "生酒本舗 Shop025",
+"company": "株式会社025",
+"addr": "秋葉区小須戸4321-1",
+"tel": "",
+"carriers": [
+"ヤマト"
+],
+"cool": true,
+"ch": "自社サイト",
+"url": "https://www.shop025.com/",
+"genre": "酒"
+},
+{
+"id": "o3-togashira.farm",
+"shop": "とがしら農場",
+"company": "有限会社戸頭農場",
+"addr": "南区戸頭383",
+"tel": "",
+"carriers": [
+"ヤマト",
+"日本郵便"
+],
+"cool": false,
+"ch": "自社サイト",
+"url": "https://togashira.farm/",
+"genre": "米・農産物"
+},
+{
+"id": "o3-www.inakazakaya.jp",
+"shop": "田舎酒屋こめや",
+"company": "有限会社こめや",
+"addr": "南区茨曽根1841",
+"tel": "",
+"carriers": [
+"ヤマト"
+],
+"cool": true,
+"ch": "自社サイト",
+"url": "https://www.inakazakaya.jp/",
+"genre": "酒"
+},
+{
+"id": "o3-www.kettle-niigata.jp",
+"shop": "kettle",
+"company": "株式会社ケトル",
+"addr": "西区五十嵐2の町8466-5",
+"tel": "",
+"carriers": [
+"佐川"
+],
+"cool": false,
+"ch": "自社サイト",
+"url": "https://www.kettle-niigata.jp/",
+"genre": "雑貨・その他"
+},
+{
+"id": "o3-principlecosmetics.com",
+"shop": "Principle Cosmetics",
+"company": "株式会社PrincipleCosmetics",
+"addr": "西蒲区鱸626",
+"tel": "",
+"carriers": [
+"ヤマト"
+],
+"cool": false,
+"ch": "自社サイト",
+"url": "https://principlecosmetics.com/",
+"genre": "雑貨・その他"
+},
+{
+"id": "o3-www.ns-mineral.co.jp",
+"shop": "エヌズミネラル（鉱物標本）",
+"company": "株式会社エヌズミネラル",
+"addr": "西蒲区馬堀4706-1",
+"tel": "",
+"carriers": [
+"日本郵便"
+],
+"cool": false,
+"ch": "自社サイト",
+"url": "https://www.ns-mineral.co.jp/",
+"genre": "本・趣味・文具"
+},
+{
+"id": "o3-quadays.jp",
+"shop": "キュアデイズ公式オンラインショップ",
+"company": "株式会社スキンキュア・ラボ",
+"addr": "中央区万代1-3-7 NDK万代ビル5F",
+"tel": "",
+"carriers": [
+"ヤマト",
+"佐川"
+],
+"cool": false,
+"ch": "自社サイト",
+"url": "https://quadays.jp/",
+"genre": "雑貨・その他"
+},
+{
+"id": "o3-bungukan-takizawa.com",
+"shop": "文具館タキザワ",
+"company": "株式会社滝沢印刷",
+"addr": "中央区愛宕2-2-7",
+"tel": "",
+"carriers": [
+"ヤマト"
+],
+"cool": false,
+"ch": "自社サイト",
+"url": "https://bungukan-takizawa.com/",
+"genre": "本・趣味・文具"
+},
+{
+"id": "o3-lapis-rosea.com",
+"shop": "LAPIS ROSEA（ラピスロゼア）",
+"company": "株式会社アンジュール",
+"addr": "南区堀掛465-1",
+"tel": "",
+"carriers": [],
+"cool": true,
+"ch": "自社サイト",
+"url": "https://lapis-rosea.com/",
+"genre": "雑貨・その他"
+},
+{
+"id": "o3-artefakt.jp",
+"shop": "ARTEFAKT COFFEE",
+"company": "個人",
+"addr": "中央区古町通10番町1666",
+"tel": "",
+"carriers": [
+"日本郵便"
+],
+"cool": false,
+"ch": "自社サイト",
+"url": "https://artefakt.jp/",
+"genre": "菓子・飲料"
+}
+],
+"merge": [
+{
+"to": "b-souzaburou.shop-pro.jp",
+"ch": "楽天",
+"url": "https://www.rakuten.co.jp/souzaburou/",
+"car": [
+"ヤマト",
+"佐川",
+"日本郵便"
+],
+"cool": true
+},
+{
+"to": "y-komenoya",
+"ch": "楽天",
+"url": "https://www.rakuten.co.jp/komenoya/",
+"car": [
+"ヤマト",
+"佐川",
+"日本郵便"
+],
+"cool": false
+},
+{
+"to": "o2-finepet-pet.com",
+"ch": "楽天",
+"url": "https://www.rakuten.co.jp/finepet/",
+"car": [
+"ヤマト",
+"佐川",
+"日本郵便"
+],
+"cool": false
+},
+{
+"to": "y-urbene",
+"ch": "楽天",
+"url": "https://www.rakuten.co.jp/urbene/",
+"car": [
+"ヤマト",
+"佐川",
+"日本郵便"
+],
+"cool": false
+},
+{
+"to": "y-livewell",
+"ch": "楽天",
+"url": "https://www.rakuten.co.jp/livewell/",
+"car": [
+"ヤマト",
+"佐川"
+],
+"cool": false
+},
+{
+"to": "y-kgtomioka",
+"ch": "楽天",
+"url": "https://www.rakuten.co.jp/kgtomioka/",
+"car": [
+"ヤマト",
+"佐川",
+"日本郵便"
+],
+"cool": true
+},
+{
+"to": "m-22",
+"ch": "楽天",
+"url": "https://www.rakuten.co.jp/okomekometouji/",
+"car": [
+"ヤマト",
+"佐川",
+"日本郵便"
+],
+"cool": false
+},
+{
+"to": "o2-www.shop-kishimoto.com",
+"ch": "楽天",
+"url": "https://www.rakuten.co.jp/kishimoto/",
+"car": [
+"ヤマト",
+"佐川",
+"日本郵便"
+],
+"cool": true
+},
+{
+"to": "f-38",
+"ch": "楽天",
+"url": "https://www.rakuten.co.jp/minemurajo-zo/",
+"car": [
+"ヤマト"
+],
+"cool": true
+},
+{
+"to": "o2-www.niigata-ogawaya.co.jp",
+"ch": "楽天",
+"url": "https://www.rakuten.co.jp/niigataogawaya/",
+"car": [
+"ヤマト"
+],
+"cool": true
+},
+{
+"to": "m-226",
+"ch": "楽天",
+"url": "https://www.rakuten.co.jp/pikaichi/",
+"car": [
+"ヤマト",
+"佐川",
+"日本郵便"
+],
+"cool": true
+},
+{
+"to": "taueuta",
+"ch": "Yahoo!",
+"url": "https://store.shopping.yahoo.co.jp/niigatataueuta/",
+"car": [
+"ヤマト",
+"佐川",
+"日本郵便"
+],
+"cool": false
+},
+{
+"to": "m-229",
+"ch": "Yahoo!",
+"url": "https://store.shopping.yahoo.co.jp/turiguno-fishers/",
+"car": [
+"ヤマト",
+"佐川",
+"日本郵便"
+],
+"cool": false
+},
+{
+"to": "kcshop000",
+"ch": "Yahoo!",
+"url": "https://store.shopping.yahoo.co.jp/kckenc/",
+"car": [
+"ヤマト",
+"佐川",
+"日本郵便"
+],
+"cool": false
+},
+{
+"to": "echigoyonezo",
+"ch": "Yahoo!",
+"url": "https://store.shopping.yahoo.co.jp/echigoyonezo/",
+"car": [
+"ヤマト",
+"佐川",
+"日本郵便"
+],
+"cool": true
+},
+{
+"to": "adachiseisakusyo",
+"ch": "自社サイト",
+"url": "https://adachi-factory.shop/"
+},
+{
+"to": "r2-lacus",
+"ch": "自社サイト",
+"url": "https://metimefoods.jp/"
+},
+{
+"to": "okomestore",
+"ch": "自社サイト",
+"url": "https://www.nourin.co.jp/"
+},
+{
+"to": "y-kiri-pro",
+"ch": "自社サイト",
+"url": "https://kirikenzai.com/",
+"car": [
+"佐川",
+"福山"
+],
+"cool": false
+},
+{
+"to": "o2-rato.co.jp",
+"ch": "自社サイト",
+"url": "https://www.philment.com/",
+"car": [
+"ヤマト"
+],
+"cool": false
+},
+{
+"to": "m-141",
+"ch": "自社サイト",
+"url": "https://www.akiha-gbw.com/",
+"car": [],
+"cool": false
+}
+],
+"fix": {
+"hokuetsu-noji": {
+"addr": "西蒲区巻甲12010"
+},
+"kizamu-note": {}
+}
+}
