@@ -5,7 +5,8 @@
 ## これは何か
 - 新潟市8区に所在地がある、ネット通販をしている事業者のリスト（653件）。物流の営業先リストとして使う。
 - 本番：`niigata-shops.html`（データもページに埋め込み済み。1ファイルで動く）
-- 公開URL：https://kazzki-max2323.github.io/haisou/niigata-shops.html （`/haisou/` を開いても移動する）
+- 公開URL：https://kazzki-max2323.github.io/haisou/niigata-shops.html （`/haisou/` を開いても移動する）。自分用で、人には教えない（GitHubがたどれるため）
+- 人に渡す用：https://bespoke-sfogliatella-1c9d7e.netlify.app/ （Netlify。2026/12/16にhaisouのmainと連携済みで、pushすると自動更新。`netlify.toml` でページ2枚だけを公開し、HANDOFF.md や work/ は載らない）
 - claude.ai版（https://claude.ai/artifact/Fmcw3Dr73GZMFYA4yhbU2K）は「誰でも見られる」設定のため更新が止められ、Version 16（住所の複数指定まで）で止まっている。GitHub版が最新。
 
 ## 進め方の決まり
