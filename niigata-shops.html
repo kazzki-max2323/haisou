@@ -267,7 +267,7 @@ footer{color:var(--muted);font-size:12px;display:grid;gap:4px}
 <section class="panel" aria-label="絞り込み">
   <div class="controls">
     <label for="q">キーワード
-      <input type="search" id="q" placeholder="店名・会社名・町名">
+      <input type="search" id="q" placeholder="店名・会社名・町名・ジャンル・配送会社（スペースで複数）">
     </label>
     <label for="addrq">住所（複数可・どれかに当てはまる）
       <input type="search" id="addrq" placeholder="例：東大通、花園、八千代" style="min-width:16em">
@@ -527,17 +527,31 @@ const gbox=document.getElementById("genres");
 document.getElementById("clearall").addEventListener("click",()=>{
   ["q","addrq"].forEach(id=>document.getElementById(id).value="");
   ["ward","carrier","ch"].forEach(id=>document.getElementById(id).value="");
-  Object.assign(state,{q:"",addr:[],ward:"",carrier:"",ch:"",genre:""});
+  Object.assign(state,{q:"",qt:[],addr:[],ward:"",carrier:"",ch:"",genre:""});
   gbox.querySelectorAll(".chip").forEach(x=>x.setAttribute("aria-pressed",x.textContent==="すべて"?"true":"false"));
   render();
 });
 function syncClear(){document.getElementById("clearall").disabled=!(state.q||state.addr.length||state.ward||state.carrier||state.ch||state.genre);}
-document.getElementById("q").addEventListener("input",e=>{state.q=e.target.value.trim();render();});
-const normAddr=s=>s.replace(/[０-９]/g,c=>String.fromCharCode(c.charCodeAt(0)-0xFEE0)).replace(/[－−ー‐]/g,"-");
-document.getElementById("addrq").addEventListener("input",e=>{state.addr=[...new Set(normAddr(e.target.value).split(/[、,，\s　・／/]+/).map(x=>x.trim()).filter(Boolean))];render();});
+document.getElementById("q").addEventListener("input",e=>{state.q=e.target.value.trim();state.qt=terms(state.q);render();});
+// 検索用のそろえ方：全角半角・大文字小文字・カタカナ/ひらがな・丁目/番地/号とハイフン・(株)・旧字体・スペースの違いを吸収
+const KN={"一":1,"二":2,"三":3,"四":4,"五":5,"六":6,"七":7,"八":8,"九":9};
+function nz(s){
+  s=String(s||"").normalize("NFKC").toLowerCase();
+  s=s.replace(/([一二三四五六七八九十]+)(?=丁目|番町|ノ町|の町)/g,m=>{if(m.includes("十")){const [a,b]=m.split("十");return String((a?KN[a]:1)*10+(b?KN[b]:0));}return m.split("").map(c=>KN[c]).join("");});
+  s=s.replace(/(\d)\s*[‐‑‒–—―−ーｰ\-]\s*(?=\d)/g,"$1-");
+  s=s.replace(/(\d+)\s*丁目\s*/g,"$1-").replace(/(\d+)\s*番地?\s*(?=\d)/g,"$1-").replace(/(\d+)\s*(番地|番|号)/g,"$1");
+  s=s.replace(/\(株\)/g,"株式会社").replace(/\(有\)/g,"有限会社").replace(/\(合\)/g,"合同会社");
+  s=s.replace(/[髙]/g,"高").replace(/[﨑嵜]/g,"崎").replace(/[邉邊]/g,"辺").replace(/ヶ/g,"ケ").replace(/ヵ/g,"カ");
+  s=s.replace(/[ァ-ヶ]/g,c=>String.fromCharCode(c.charCodeAt(0)-0x60));
+  s=s.replace(/新潟県|新潟市/g,"").replace(/[\s・･'’"”“.,、。]/g,"");
+  return s.replace(/-+$/,"");
+}
+const normAddr=nz;
+const terms=s=>[...new Set(String(s).split(/[\s　、,，]+/).map(nz).filter(Boolean))];
+document.getElementById("addrq").addEventListener("input",e=>{state.addr=[...new Set(e.target.value.split(/[、,，\s　・／/]+/).map(nz).filter(Boolean))];render();});
 function drawAddrHit(){const el=document.getElementById("addrhit");if(!state.addr.length){el.textContent="";return;}
   const base=ROWS.filter(r=>match(r,true));
-  el.innerHTML=state.addr.map(t=>`${esc(t)} <b>${base.filter(r=>normAddr(r.ward+r.addr).includes(t)).length}</b>件`).join("・");}
+  el.innerHTML=state.addr.map(t=>`${esc(t)} <b>${base.filter(r=>keyA(r).includes(t)).length}</b>件`).join("・");}
 ["ward","carrier","ch"].forEach(id=>document.getElementById(id).addEventListener("change",e=>{state[id]=e.target.value;render();}));
 document.querySelectorAll("th button").forEach(b=>b.addEventListener("click",()=>{
   const k=b.dataset.k; state.sort.dir=(state.sort.k===k&&state.sort.dir==="asc")?"desc":"asc"; state.sort.k=k;
@@ -545,10 +559,12 @@ document.querySelectorAll("th button").forEach(b=>b.addEventListener("click",()=
 }));
 
 function jpLabel(r){return "日本郵便"+({P:"（ゆうパック）",M:"（ゆうパケット等）",PM:"（ゆうパック・ゆうパケット等）"}[r.jp]||"");}
+function keyA(r){return r._a||(r._a=nz(r.ward+r.addr));}
+function keyQ(r){return r._k||(r._k=nz([r.shop,r.company,r.ward,r.addr,r.genre,r.ch.join(" "),r.carriers.join(" "),r.jp&&r.jp.includes("P")?"ゆうパック":"",r.jp&&r.jp.includes("M")?"ゆうパケット":"",r.cool?"クール便 冷蔵 冷凍":"",r.cnote||""].join("|")));}
 function match(r,skipAddr){
   if(!state.ck && state.ch!=="新潟直送計画" && r.ch.length===1 && r.ch[0]==="新潟直送計画") return false;
-  if(!skipAddr&&state.addr.length){const s=normAddr(r.ward+r.addr); if(!state.addr.some(t=>s.includes(t))) return false;}
-  if(state.q){const s=(r.shop+r.company+r.ward+r.addr).toLowerCase(); if(!s.includes(state.q.toLowerCase())) return false;}
+  if(!skipAddr&&state.addr.length){const s=keyA(r); if(!state.addr.some(t=>s.includes(t))) return false;}
+  if(state.qt&&state.qt.length){const s=keyQ(r); if(!state.qt.every(t=>s.includes(t))) return false;}
   if(state.ward && r.ward!==state.ward) return false;
   if(state.genre && r.genre!==state.genre) return false;
   if(state.ch==="multi"){ if(r.ch.length<2) return false; } else if(state.ch && !r.ch.includes(state.ch)) return false;
