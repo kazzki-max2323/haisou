@@ -1,0 +1,9 @@
+# Netlify 用の設定。リストのページ2枚だけを dist/ に入れて公開する（work/ や HANDOFF.md などは載せない）
+[build]
+  publish = "dist"
+  command = "rm -rf dist && mkdir dist && cp niigata-shops.html dist/index.html && sed 's#href=\"niigata-shops.html\"#href=\"./\"#' niigata-chokuso.html > dist/niigata-chokuso.html"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow, noarchive"
